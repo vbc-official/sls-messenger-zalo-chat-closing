@@ -1,0 +1,17 @@
+{
+  "name": "sls-messenger-zalo-chat-closing",
+  "displayName": "Kịch bản tư vấn và chốt đơn qua tin nhắn Facebook Messenger và Zalo",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sls-messenger-zalo-chat-closing",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kịch bản tư vấn và chốt đơn qua tin nhắn Facebook Messenger và Zalo - Thiết kế quy trình và bộ kịch bản chốt đơn qua tin nhắn Facebook Messenger | AI Skill Bán hàng B2B & CRM",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill sls-messenger-zalo-chat-closing cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho sls-messenger-zalo-chat-closing"
+  ]
+}
